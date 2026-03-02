@@ -12,7 +12,7 @@ This project explores deep learning approaches to image classification using the
 
 | File | Description |
 |------|-------------|
-| `train.py` | Main training and evaluation script |
+| `fashion_cnn.py` | Main training and evaluation script |
 | `report.pdf` | Full project report with results and analysis |
 | `requirements.txt` | Python dependencies |
 
