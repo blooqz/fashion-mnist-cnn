@@ -30,7 +30,7 @@ Fashion-MNIST consists of 70,000 grayscale images (28x28 pixels) across 10 cloth
 
 ```bash
 pip install -r requirements.txt
-python train.py
+python fashion_cnn.py
 ```
 
 The script will automatically download the Fashion-MNIST dataset and train all three models. Results including accuracy curves, confusion matrices, and sample predictions are saved to the `figures/` directory.
